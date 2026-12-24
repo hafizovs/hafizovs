@@ -64,7 +64,7 @@ Delivered products for **Inter RAO (PJSC, electricity holding)**, **Rosseti (PJS
 
 ## 📫 Contact
 
-- **Website:** [hafizovs.github.io](https://hafizovs.github.io/)
+- **Website:** [hafizov.dev](https://hafizov.dev/)
 - **Email:** khafizovsf@gmail.com
 - **GitHub:** [hafizovs](https://github.com/hafizovs)
 - **LinkedIn:** [linkedin.com/in/hafizov](https://www.linkedin.com/in/hafizov)

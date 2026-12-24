@@ -29,7 +29,10 @@ Delivered products for **Inter RAO (PJSC, electricity holding)**, **Rosseti (PJS
 
 ## 💼 Experience
 
-**Frontend Developer — NECTECH LLC** · *Oct 2023 – Present*  
+**Frontend Developer — Freelance** · *Oct 2026 – Present*  
+- Building web applications with Angular, React, and TypeScript on a project basis.
+
+**Frontend Developer — NECTECH LLC** · *Oct 2023 – Oct 2026*  
 - Designed and built the **Digital Twin of Thermal Power Plants** and **Intelligent Relay Protection and Automation System** Angular platforms from scratch on FSD for Inter RAO (PJSC) and the National Energy Company (NEK Group).  
 - Built a graphic editor on Clean Architecture: **60 FPS** with **1,000** nodes.  
 - Created a UI kit of **30+** components; raised unit-test coverage to **60%** and halved CI time (**12 → 6** min).  
